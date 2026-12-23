@@ -555,6 +555,8 @@ header.glass>div>#jamWidget+#roleTag{margin-left:.5rem}
 @media (prefers-reduced-motion:reduce){.kk-cup,.kk-st,.logo-live .ll-pic,.logo-live .ll-steam path{animation:none!important}}
 @media print{.logo-live .ll-steam{display:none}}
 </style>
+  <link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 
 <body>
@@ -4232,5 +4234,8 @@ header.glass{background:rgba(255,255,255,.92)!important;border-bottom:1px solid 
 #voidDlg{border:0;border-radius:20px;padding:22px;width:min(390px,92vw);background:#fff;color:#2C1E16}
 #voidDlg::backdrop{background:rgba(44,30,22,.45)}
 </style>
+  <script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
 </body>
 </html>
